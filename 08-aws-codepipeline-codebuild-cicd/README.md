@@ -50,9 +50,3 @@ An end-to-end automated CI/CD pipeline built with native AWS developer tools to 
 * **Cloud Cost Hygiene:** Verified end-to-end automated updates via `git commit` & `git push`, followed by full teardown of the Elastic Beanstalk environment, RDS instance, and S3 artifacts.
 
 ---
-
-## Repository Contents
-
-* **`README.md`** — Architecture flow, implementation stages, and key engineering concepts.
-* **`buildspec.yml`** — Sanitized AWS CodeBuild specification for build-time RDS property injection and Maven packaging.
-* **`RUNBOOK.md`** — Step-by-step console/CLI setup, database seeding, pipeline wiring, verification, and teardown guide.

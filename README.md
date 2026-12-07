@@ -33,3 +33,6 @@ This repository is where I keep all the hands-on DevOps and cloud projects I hav
 
 9. **[Project 9 — Multi-Tier Web App Deployment on Google Cloud (GCP)](09-gcp-multi-tier-deployment/)**
    Here I automated the multi-tier vProfile deployment on GCP using `gcloud` shell scripts—setting up a custom VPC with Cloud NAT, Private Service Access for Cloud SQL and Memorystore, internal Cloud DNS, a Golden Image Managed Instance Group, and a Global HTTPS Load Balancer with wildcard SSL.
+
+10. **[Project 10 — Multi-Tier Web App Deployment on Kubernetes](10-k8s-multi-tier-web-app-deployment/)**
+    In this project I deployed the containerized 5-tier vProfile stack onto an AWS Kubernetes cluster using 11 declarative manifests—wiring together Deployments, `ClusterIP` Services, Secrets, an EBS `PersistentVolumeClaim` for MySQL, DNS readiness `initContainers`, and an NGINX Ingress Controller routing external traffic through an AWS Load Balancer.

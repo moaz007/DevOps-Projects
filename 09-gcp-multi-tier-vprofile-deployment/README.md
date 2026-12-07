@@ -54,8 +54,3 @@ An end-to-end, multi-tier cloud deployment of the `vProfile` Java web applicatio
 * **Declarative Infrastructure Scripting & Cost Hygiene:** Automated deployment and reverse-order cleanup via parameterized `gcloud` CLI scripts (`backend.sh`, `frontend_1.sh`, `frontend_2.sh`, `list.sh`, `rollback.sh`), followed by full resource audit verification (`Listed 0 items` across all billable services).
 
 ---
-
-## Repository Contents
-
-* **`README.md`** — GCP architecture diagram, implementation stages, and key engineering concepts.
-* **`RUNBOOK.md`** — Step-by-step execution, DNS/SSL verification, resource audit, and cost-safe teardown guide.
