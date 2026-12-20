@@ -31,7 +31,7 @@ This repository is where I keep all the hands-on DevOps and cloud projects I hav
 8. **[Project 8 — AWS CI/CD Pipeline with CodePipeline & CodeBuild](08-aws-codepipeline-codebuild-cicd/)**
    In this project I built an AWS-native CI/CD pipeline connecting Bitbucket to AWS CodePipeline and CodeBuild to inject RDS credentials at build time, package the vProfile `.war` artifact with Maven, and deploy automatically to Elastic Beanstalk.
 
-9. **[Project 9 — Multi-Tier Web App Deployment on Google Cloud (GCP)](09-gcp-multi-tier-deployment/)**
+9. **[Project 9 — Multi-Tier Web App Deployment on Google Cloud (GCP)](09-gcp-multi-tier-vprofile-deployment/)**
    Here I automated the multi-tier vProfile deployment on GCP using `gcloud` shell scripts—setting up a custom VPC with Cloud NAT, Private Service Access for Cloud SQL and Memorystore, internal Cloud DNS, a Golden Image Managed Instance Group, and a Global HTTPS Load Balancer with wildcard SSL.
 
 10. **[Project 10 — Multi-Tier Web App Deployment on Kubernetes](10-k8s-multi-tier-web-app-deployment/)**
