@@ -36,3 +36,6 @@ This repository is where I keep all the hands-on DevOps and cloud projects I hav
 
 10. **[Project 10 — Multi-Tier Web App Deployment on Kubernetes](10-k8s-multi-tier-web-app-deployment/)**
     In this project I deployed the containerized 5-tier vProfile stack onto an AWS Kubernetes cluster using 11 declarative manifests—wiring together Deployments, `ClusterIP` Services, Secrets, an EBS `PersistentVolumeClaim` for MySQL, DNS readiness `initContainers`, and an NGINX Ingress Controller routing external traffic through an AWS Load Balancer.
+
+   11. **[Project 11 — End-to-End GitOps on AWS EKS](11-gitops-eks-argocd/)**
+    In this project I deployed the multi-tier vProfile stack onto AWS EKS using a three-repo GitOps workflow (`Infra-vprofile`, `app-vprofile`, and `helm-vprofile`)—combining Terraform-managed EKS infrastructure with PR plans and drift checks, a GitHub Actions CI pipeline (Maven, SonarQube, ECR, and `yq` Helm updates), and ArgoCD auto-sync behind an AWS Load Balancer Controller and ACM TLS.
