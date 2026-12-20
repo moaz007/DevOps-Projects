@@ -43,5 +43,5 @@ This repository is where I keep all the hands-on DevOps and cloud projects I hav
 
 ### Other Hands-On Labs
 
-* **Monitoring & Observability (Prometheus, Grafana & Loki):** Deployed Prometheus, Grafana, and Loki across 4 AWS EC2 instances (`prometheus`, `grafana`, `loki`, `webserver`) to monitor `webserver-appstat` metrics using custom PromQL queries, dynamic `$Endpoint` dashboard variables, Loki log aggregation, and Slack alert notifications[cite: 20]. Debugged a duplicate `load.sh` process spiking CPU load and fixed a disk-fill alert test by moving the `fallocate` file off `tmpfs` (`/tmp`) onto the root partition (`/root/filltest.bin`)[cite: 20].
+* **Monitoring & Observability (Prometheus, Grafana & Loki):** Deployed Prometheus, Grafana, and Loki across 4 AWS EC2 instances (`prometheus`, `grafana`, `loki`, `webserver`) to monitor `webserver-appstat` metrics using custom PromQL queries, dynamic `$Endpoint` dashboard variables, Loki log aggregation, and Slack alert notifications. Debugged a duplicate `load.sh` process spiking CPU load and fixed a disk-fill alert test by moving the `fallocate` file off `tmpfs` (`/tmp`) onto the root partition (`/root/filltest.bin`).
 * **GitLab CI/CD:** Configured multi-account SSH access and built a `.gitlab-ci.yml` pipeline with offline Trivy vulnerability scanning (`--scanners vuln --offline-scan`).
