@@ -7,8 +7,7 @@ This repository is where I keep all the hands-on DevOps and cloud projects I hav
 ### My Projects
 
 1. **[Project 1 — Flask App with Nginx & Docker Compose](01-flask-nginx-docker-compose/)**
-   A simple python Flask app with Nginix reverse proxy using Docker Compose which runs over Docker bridge network so Nginx routes it's traffic once Flask app passes it's health check.
-   
+   A simple Python Flask app with an Nginx reverse proxy using Docker Compose, running over a Docker bridge network so Nginx routes its traffic once the Flask app passes its health check.
 
 2. **[Project 2 — Automated CI/CD with GitHub Actions & GHCR](02-flask-github-actions-ghcr-cicd/)**
    In this project I set up a GitHub Actions workflow that runs `pytest` on every push, builds the Docker image, and pushes tagged images straight to GitHub Container Registry.
@@ -23,7 +22,7 @@ This repository is where I keep all the hands-on DevOps and cloud projects I hav
    Here I built a multi-stage Jenkins pipeline that pulls Java code, runs Maven builds and unit tests, checks code quality with SonarQube quality gates, and uploads versioned artifacts.
 
 6. **[Project 6 — AWS Web Infrastructure with Terraform](06-terraform-aws-web-infra/)**
-   This project is my hands on guide for learning Terraform and replacing AWS Console Clicks with Terraform code, starting from hardcoded EC2 resources and moving to variables, SSH provisioners, outputs, and an S3 remote state backend. 
+   This project is my hands-on guide for learning Terraform and replacing AWS Console clicks with Terraform code, starting from hardcoded EC2 resources and moving to variables, SSH provisioners, outputs, and an S3 remote state backend.
 
 7. **[Project 7 — Server Configuration & AWS Provisioning with Ansible](07-ansible-multi-os-config-mgmt/)**
    Here I used Ansible to configure mixed servers agentlessly over SSH—moving from a raw playbook to reusable Ansible Roles, and EC2 provisioning through playbook.
@@ -37,5 +36,12 @@ This repository is where I keep all the hands-on DevOps and cloud projects I hav
 10. **[Project 10 — Multi-Tier Web App Deployment on Kubernetes](10-k8s-multi-tier-web-app-deployment/)**
     In this project I deployed the containerized 5-tier vProfile stack onto an AWS Kubernetes cluster using 11 declarative manifests—wiring together Deployments, `ClusterIP` Services, Secrets, an EBS `PersistentVolumeClaim` for MySQL, DNS readiness `initContainers`, and an NGINX Ingress Controller routing external traffic through an AWS Load Balancer.
 
-   11. **[Project 11 — End-to-End GitOps on AWS EKS](11-gitops-eks-argocd/)**
+11. **[Project 11 — End-to-End GitOps on AWS EKS](11-gitops-eks-argocd/)**
     In this project I deployed the multi-tier vProfile stack onto AWS EKS using a three-repo GitOps workflow (`Infra-vprofile`, `app-vprofile`, and `helm-vprofile`)—combining Terraform-managed EKS infrastructure with PR plans and drift checks, a GitHub Actions CI pipeline (Maven, SonarQube, ECR, and `yq` Helm updates), and ArgoCD auto-sync behind an AWS Load Balancer Controller and ACM TLS.
+
+---
+
+### Other Hands-On Labs
+
+* **Monitoring & Observability (Prometheus, Grafana & Loki):** Deployed Prometheus, Grafana, and Loki across 4 AWS EC2 instances (`prometheus`, `grafana`, `loki`, `webserver`) to monitor `webserver-appstat` metrics using custom PromQL queries, dynamic `$Endpoint` dashboard variables, Loki log aggregation, and Slack alert notifications[cite: 20]. Debugged a duplicate `load.sh` process spiking CPU load and fixed a disk-fill alert test by moving the `fallocate` file off `tmpfs` (`/tmp`) onto the root partition (`/root/filltest.bin`)[cite: 20].
+* **GitLab CI/CD:** Configured multi-account SSH access and built a `.gitlab-ci.yml` pipeline with offline Trivy vulnerability scanning (`--scanners vuln --offline-scan`).
